@@ -43,3 +43,7 @@ The dashboard provides a summary of the student's academic progress, including t
 ### Application Settings
 
 The settings component manages user preferences such as notification status and application theme.
+
+## Git Workflow
+
+This repository demonstrates Git branching, merging, file operations, stashing, commit management, conflict resolution, and recovery.
