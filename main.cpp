@@ -2,6 +2,7 @@
 #include <string>
 #include "include/student.h"
 #include "include/login.h"
+#include "include/profile.h"
 
 void printWelcomeMessage() {
     std::cout << "Welcome to Git !" << std::endl;
@@ -45,6 +46,14 @@ if (login.authenticate(username, password)) {
 } else {
     std::cout << "Invalid username or password.\n";
 }
+
+ProfileManager profile(
+    "Computer Science student interested in software development",
+    "9876543210"
+);
+
+std::cout << "\n--- Student Profile ---\n";
+profile.displayProfile();
 
     return 0;
 }
