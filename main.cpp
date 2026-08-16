@@ -1,6 +1,7 @@
 #include <iostream>
 #include <string>
 #include "include/student.h"
+#include "include/login.h"
 
 void printWelcomeMessage() {
     std::cout << "Welcome to Git !" << std::endl;
@@ -24,6 +25,17 @@ int main() {
 
 std::cout << "\n--- Student Information ---\n";
 student.display();
+
+LoginManager login("deepak", "git123");
+
+std::cout << "\n--- Login ---\n";
+
+if (login.authenticate("deepak", "git123")) {
+    std::cout << "Login successful for user: "
+              << login.getUsername() << '\n';
+} else {
+    std::cout << "Login failed.\n";
+}
 
     return 0;
 }
