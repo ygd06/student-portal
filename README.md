@@ -51,3 +51,7 @@ This repository demonstrates Git branching, merging, file operations, stashing, 
 ## Development Notes
 
 The project is developed incrementally using Git feature branches.
+
+## Current Components
+
+The application currently includes student management, authentication, profile management, dashboard functionality, and user settings.
