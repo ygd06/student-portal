@@ -55,5 +55,13 @@ ProfileManager profile(
 std::cout << "\n--- Student Profile ---\n";
 profile.displayProfile();
 
+profile.updateProfile(
+    "Computer Science student focused on systems and software engineering",
+    "9876501234"
+);
+
+std::cout << "\n--- Updated Profile ---\n";
+profile.displayProfile();
+
     return 0;
 }

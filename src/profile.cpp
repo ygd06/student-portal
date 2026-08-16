@@ -12,6 +12,12 @@ void ProfileManager::displayProfile() const {
     std::cout << "Phone: " << phone << '\n';
 }
 
+void ProfileManager::updateProfile(const std::string& newBio,
+                                   const std::string& newPhone) {
+    bio = newBio;
+    phone = newPhone;
+}
+
 std::string ProfileManager::getBio() const {
     return bio;
 }
