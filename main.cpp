@@ -4,6 +4,8 @@
 #include "include/login.h"
 #include "include/profile.h"
 #include "include/dashboard.h"
+#include "include/settings.h"
+
 
 void printWelcomeMessage() {
     std::cout << "Welcome to Git !" << std::endl;
@@ -68,6 +70,11 @@ Dashboard dashboard(6, 3);
 
 std::cout << "\n--- Student Dashboard ---\n";
 dashboard.displaySummary();
+
+SettingsManager settings(true, "Dark");
+
+std::cout << "\n--- Application Settings ---\n";
+settings.displaySettings();
 
     return 0;
 }
