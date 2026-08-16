@@ -82,5 +82,8 @@ settings.setTheme("Light");
 std::cout << "\n--- Updated Settings ---\n";
 settings.displaySettings();
 
+std::cout << "\n--- Notifications ---\n";
+std::cout << "You have 3 new notifications.\n";
+
     return 0;
 }
