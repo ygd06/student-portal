@@ -3,6 +3,7 @@
 #include "include/student.h"
 #include "include/login.h"
 #include "include/profile.h"
+#include "include/dashboard.h"
 
 void printWelcomeMessage() {
     std::cout << "Welcome to Git !" << std::endl;
@@ -62,6 +63,11 @@ profile.updateProfile(
 
 std::cout << "\n--- Updated Profile ---\n";
 profile.displayProfile();
+
+Dashboard dashboard(6, 3);
+
+std::cout << "\n--- Student Dashboard ---\n";
+dashboard.displaySummary();
 
     return 0;
 }
