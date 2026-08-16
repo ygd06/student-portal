@@ -30,11 +30,20 @@ LoginManager login("deepak", "git123");
 
 std::cout << "\n--- Login ---\n";
 
-if (login.authenticate("deepak", "git123")) {
+std::string username;
+std::string password;
+
+std::cout << "Username: ";
+std::cin >> username;
+
+std::cout << "Password: ";
+std::cin >> password;
+
+if (login.authenticate(username, password)) {
     std::cout << "Login successful for user: "
               << login.getUsername() << '\n';
 } else {
-    std::cout << "Login failed.\n";
+    std::cout << "Invalid username or password.\n";
 }
 
     return 0;
