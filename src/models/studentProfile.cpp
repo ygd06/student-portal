@@ -1,6 +1,5 @@
-#include "../include/student.h"
+#include "../../include/student.h"
 #include <iostream>
-
 Student::Student(int id,
                  const std::string& name,
                  const std::string& department,
