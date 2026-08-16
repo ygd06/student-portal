@@ -55,3 +55,19 @@ The project is developed incrementally using Git feature branches.
 ## Current Components
 
 The application currently includes student management, authentication, profile management, dashboard functionality, and user settings.
+
+
+## Git Assignment Summary
+
+This repository demonstrates:
+
+- Git repository initialization
+- Branching and feature development
+- Multiple feature branches
+- Merging
+- Git stash and restoration
+- Commit amendment
+- Soft reset
+- Reflog-based recovery
+- Merge conflict resolution
+- Annotated version tagging
