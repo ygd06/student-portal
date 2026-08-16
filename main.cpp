@@ -76,5 +76,11 @@ SettingsManager settings(true, "Dark");
 std::cout << "\n--- Application Settings ---\n";
 settings.displaySettings();
 
+settings.setNotifications(false);
+settings.setTheme("Light");
+
+std::cout << "\n--- Updated Settings ---\n";
+settings.displaySettings();
+
     return 0;
 }
