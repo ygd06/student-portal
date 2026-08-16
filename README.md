@@ -35,3 +35,7 @@ The login component validates a username and password before authentication is s
 ### Student Profile
 
 The profile component stores and displays additional student information such as a short bio and contact number.
+
+### Student Dashboard
+
+The dashboard provides a summary of the student's academic progress, including the total number of courses and completed courses.
