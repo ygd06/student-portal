@@ -20,4 +20,4 @@ The project separates the student data model from the main application:
 
 - `main.cpp` - application entry point
 - `include/student.h` - student class declaration
-- `src/student.cpp` - student class implementation
+- `src/studentProfile.cpp` - student class implementation
