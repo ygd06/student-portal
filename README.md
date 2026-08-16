@@ -47,3 +47,7 @@ The settings component manages user preferences such as notification status and 
 ## Git Workflow
 
 This repository demonstrates Git branching, merging, file operations, stashing, commit management, conflict resolution, and recovery.
+
+## Development Notes
+
+The project is developed incrementally using Git feature branches.
