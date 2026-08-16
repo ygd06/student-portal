@@ -21,3 +21,15 @@ The project separates the student data model from the main application:
 - `main.cpp` - application entry point
 - `include/student.h` - student class declaration
 - `src/studentProfile.cpp` - student class implementation
+
+## Features
+
+### Student Management
+
+The application maintains basic student information including ID, name,
+department, and email.
+
+### Login Authentication
+
+The login component validates a username and password before authentication
+is successful.
