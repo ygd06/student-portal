@@ -26,10 +26,12 @@ The project separates the student data model from the main application:
 
 ### Student Management
 
-The application maintains basic student information including ID, name,
-department, and email.
+The application maintains basic student information including ID, name, department, and email.
 
 ### Login Authentication
 
-The login component validates a username and password before authentication
-is successful.
+The login component validates a username and password before authentication is successful.
+
+### Student Profile
+
+The profile component stores and displays additional student information such as a short bio and contact number.
