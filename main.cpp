@@ -1,8 +1,9 @@
 #include <iostream>
 #include <string>
+#include "include/student.h"
 
 void printWelcomeMessage() {
-    std::cout << "      Welcome to Git !       " << std::endl;
+    std::cout << "Welcome to Git !" << std::endl;
 }
 
 
@@ -10,20 +11,19 @@ void greetUser() {
     std::cout << "Hello, Developer!" << std::endl;
 }
 
-int addNumbers(int a, int b) {
-    return a + b;
-}
 
 int main() {
     printWelcomeMessage();
     greetUser();
+    Student student(
+    101,
+    "Deepak",
+    "Computer Science",
+    "deepak@example.com"
+);
 
-    int num1 = 5;
-    int num2 = 10;
-    int result = addNumbers(num1, num2);
-
-    std::cout << "The sum of " << num1 << " and " << num2 << " is: " << result << std::endl;
-    std::cout << "Program finished successfully." << std::endl;
+std::cout << "\n--- Student Information ---\n";
+student.display();
 
     return 0;
 }
