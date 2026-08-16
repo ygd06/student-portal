@@ -39,3 +39,7 @@ The profile component stores and displays additional student information such as
 ### Student Dashboard
 
 The dashboard provides a summary of the student's academic progress, including the total number of courses and completed courses.
+
+### Application Settings
+
+The settings component manages user preferences such as notification status and application theme.
