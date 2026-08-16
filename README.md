@@ -46,7 +46,7 @@ The settings component manages user preferences such as notification status and 
 
 ## Git Workflow
 
-This repository demonstrates Git branching and collaborative development workflows.
+This repository demonstrates Git branching, feature development, collaborative workflows, merging, conflict resolution, and recovery.
 
 ## Development Notes
 
