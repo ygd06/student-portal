@@ -13,3 +13,11 @@ Before working with the project, make sure the following tools are installed:
 - Git
 - A C++ compiler such as g++
 - A code editor or IDE
+
+## Project Structure
+
+The project separates the student data model from the main application:
+
+- `main.cpp` - application entry point
+- `include/student.h` - student class declaration
+- `src/student.cpp` - student class implementation
